@@ -1,0 +1,1 @@
+Welcome to the Azure Static Web Apps CLI wiki!
