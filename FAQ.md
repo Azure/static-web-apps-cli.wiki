@@ -14,7 +14,7 @@ In both cases, we reconfigure `appLocation` and `outputLocation` to reflect that
 swa start <context>
 ```
 
-## When not provided, `context` maps to the `pwd`:
+When not provided, `context` maps to the `pwd`:
 
 ```
 swa start ./
