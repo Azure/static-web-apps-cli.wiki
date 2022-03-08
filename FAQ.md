@@ -49,7 +49,7 @@ We check for runtime type. We currently support Node.js and .NET:
 
 **Important: We don't build if `context` is a dev server.**
 
-## How does it determine which config file to use?
+## How does the CLI determine which staticwebapp.config.json file to use?
 
 We scan recursively the `appLocation` for `staticwebapp.config.json` (or the legacy file `routes.json`):
 - If we find both `staticwebapp.config.json` and `routes.json`, we pick `staticwebapp.config.json`.
