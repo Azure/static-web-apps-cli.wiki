@@ -1,4 +1,4 @@
-This is a Test Plan for Testing the GA release.
+## This is a Test Plan for Testing the GA release.
 
 Before running each test plan, get the latest source from the GA branch:
 1. [ ] `git clone -b ga http://github.com/Azure/static-web-apps-cli.git`
