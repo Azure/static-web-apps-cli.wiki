@@ -1,13 +1,14 @@
 This is a Test Plan for Testing the GA release.
 
-### `swa login`
-
-Get the latest source from the GA branch:
+Before running each test plan, get the latest source from the GA branch:
 1. [ ] `git clone -b ga http://github.com/Azure/static-web-apps-cli.git`
 1. [ ] `cd static-web-apps-cli`
 1. [ ] `npm install`
 1. [ ] `npm run build`
 1. [ ] `npm test`
+
+
+### `swa login`
 
 Test plan:
 
