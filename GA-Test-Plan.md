@@ -5,6 +5,9 @@ Before running each test plan, get the latest source from the GA branch:
 1. [ ] `npm run build`
 1. [ ] `npm test`
 
+### `swa init`
+
+TODO
 
 ### `swa login`
 
@@ -33,3 +36,11 @@ AZURE_TENANT_ID=00000000-0000-0000-0000-000000000000
 1. [ ] run `node ./dist/cli/bin.js login --use-keychain false` again, the `.env` file will be used (no prompts)
 1. [ ] run `node ./dist/cli/bin.js login --use-keychain true` again, the `.env` file will be used (no prompts)
 1. [ ] try a different combination of flags (see `swa login -h`)
+
+### `swa start`
+
+TODO
+
+### `swa deploy`
+
+TODO
