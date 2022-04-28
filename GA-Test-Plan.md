@@ -17,10 +17,13 @@ Test plan:
 1. make sure there are no issues during `npm install`
 1. make sure there are no issues during `npm run build`
 1. make sure there are no issues during `npm test`
-1. login using keychain: `node ./dist/cli/bin.js login --use-keychain true`
+1. login using keychain: `node ./dist/cli/bin.js login --use-keychain`
    - you might be asked to enter your system password.
-1. login without keychain: `node ./dist/cli/bin.js login --use-keychain false`
    - the browser window will open 
+   - login with your Azure account
+1. login without keychain: `node ./dist/cli/bin.js login --no-use-keychain`
+   - the browser window will open 
+   - login with your Azure account
 1. make sure the file `​.env` ​has been created with the right project credentials
 ```
 AZURE_SUBSCRIPTION_ID=00000000-0000-0000-0000-000000000000
