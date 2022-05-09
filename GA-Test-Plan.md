@@ -31,7 +31,7 @@ Test plan:
    ```
 1. make sure the `.gitignore` file got updated with the `.env` entry.
    - only applicable if you are in a git project.
-1. run `node ./dist/cli/bin.js login --use-keychain false` again, the `.env` file will be used (no prompts)
+1. run `node ./dist/cli/bin.js login --no-use-keychain` again, the `.env` file will be used (no prompts)
 1. run `node ./dist/cli/bin.js login --use-keychain true` again, the `.env` file will be used (no prompts)
 1. try a different combination of flags (see `swa login -h`)
 
