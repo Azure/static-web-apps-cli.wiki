@@ -9,6 +9,10 @@ Before running each test plan, install the latest source from the GA branch:
 1. make sure there are no issues during `npm run build`
 1. make sure there are no issues during `npm test`
 
+### `swa`
+
+TODO
+
 ### `swa init`
 
 TODO
