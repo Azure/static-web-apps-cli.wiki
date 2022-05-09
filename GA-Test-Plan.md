@@ -5,6 +5,9 @@ Before running each test plan, install the latest source from the GA branch:
 1. `npm run build`
 1. `npm test`
 1. `npm link`
+1. make sure there are no issues during `npm install`
+1. make sure there are no issues during `npm run build`
+1. make sure there are no issues during `npm test`
 
 ### `swa init`
 
@@ -14,9 +17,6 @@ TODO
 
 Test plan:
 
-1. make sure there are no issues during `npm install`
-1. make sure there are no issues during `npm run build`
-1. make sure there are no issues during `npm test`
 1. login using keychain: `node ./dist/cli/bin.js login --use-keychain`
    - you might be asked to enter your system password.
    - the browser window will open 
