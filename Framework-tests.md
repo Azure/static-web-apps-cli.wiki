@@ -128,11 +128,11 @@ Note: for APIs, `swa start` only works if there's a web app besides the API.
   * [ ] start
   * [ ] build
   * [ ] deploy
-- [ ] docusaurus
-  * [ ] init
-  * [ ] start
-  * [ ] build
-  * [ ] deploy
+- [x] docusaurus
+  * [x] init
+  * [x] start
+  * [x] build
+  * [x] deploy
 - [ ] eleventy
   * [ ] init
   * [ ] start
