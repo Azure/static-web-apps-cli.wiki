@@ -1,9 +1,10 @@
-Before running each test plan, install the latest source from the GA branch:
+Before running each test plan, install the latest source code from the GA branch:
 1. `git clone -b ga http://github.com/Azure/static-web-apps-cli.git`
 1. `cd static-web-apps-cli`
 1. `npm install`
 1. `npm run build`
 1. `npm test`
+1. `npm run e2e:static`
 1. `npm link`
 1. make sure there are no issues during `npm install`
 1. make sure there are no issues during `npm run build`
@@ -46,6 +47,13 @@ Test plan:
 ### `swa start`
 
 TODO
+
+1. With a configuration file:
+  1. `swa start` should start the default config
+  1. `swa start name` should:
+    1. start a config called `name` if found
+    1. start an `outputLocation` called `name` if no config found
+      1. should print a warning message that we are using `outputLocation` instead of a config
 
 ### `swa build`
 
