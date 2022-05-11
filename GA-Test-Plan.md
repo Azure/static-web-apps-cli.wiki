@@ -48,12 +48,12 @@ Test plan:
 
 TODO
 
-1. With a configuration file:
-   1. `swa start` should start the default config
-   1. `swa start name` should:
-     1. start a config called `name` if found
-     1. start an `outputLocation` called `name` if no config found
-       1. should print a warning message that we are using `outputLocation` instead of a config
+#### With a configuration file:
+1. `swa start` should start the default config
+1. `swa start name` should:
+  1. start a config called `name` if found
+  1. start an `outputLocation` called `name` if no config found
+    1. should print a warning message that we are using `outputLocation` instead of a config
 
 ### `swa build`
 
